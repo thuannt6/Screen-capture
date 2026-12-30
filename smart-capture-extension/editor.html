@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Smart Capture Editor</title>
+    <link rel="stylesheet" href="editor.css" />
+  </head>
+  <body>
+    <main>
+      <div id="status" role="status">Loading capture...</div>
+
+      <div id="toolbar" aria-label="Annotation toolbar">
+        <button class="tool active" type="button" data-tool="rectangle" title="Rectangle">
+          Rectangle
+        </button>
+        <button class="tool" type="button" data-tool="ellipse" title="Ellipse">
+          Ellipse
+        </button>
+        <button class="tool" type="button" data-tool="marker" title="Numbered marker">
+          Marker
+        </button>
+        <span class="divider" aria-hidden="true"></span>
+        <button id="undo" type="button" title="Undo (Ctrl+Z)">Undo</button>
+        <button id="reset" type="button" title="Clear annotations">Reset</button>
+        <button id="download" type="button" title="Download PNG">Download PNG</button>
+        <button id="copy" type="button" title="Copy image to clipboard">
+          Copy to Clipboard
+        </button>
+      </div>
+
+      <section id="canvas-shell" aria-label="Captured image editor">
+        <canvas id="capture-canvas" aria-label="Captured image"></canvas>
+      </section>
+    </main>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="editor.js"></script>
+  </body>
+</html>
