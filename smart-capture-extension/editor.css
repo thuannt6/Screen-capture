@@ -1,0 +1,127 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, Arial, sans-serif;
+  background: #111318;
+  color: #f5f5f5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+  background: #111318;
+}
+
+body {
+  padding: 84px 24px 24px;
+}
+
+main {
+  width: 100%;
+}
+
+#status {
+  margin: 0 auto 18px;
+  max-width: 1100px;
+  color: #c7cad1;
+  text-align: center;
+}
+
+#toolbar {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  z-index: 10;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  max-width: calc(100vw - 24px);
+  padding: 9px;
+  transform: translateX(-50%);
+  border: 1px solid #343740;
+  border-radius: 12px;
+  background: rgba(31, 33, 39, 0.96);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+  overflow-x: auto;
+}
+
+button {
+  min-height: 34px;
+  padding: 7px 11px;
+  border: 1px solid #484b55;
+  border-radius: 7px;
+  background: #292c33;
+  color: #f5f5f5;
+  font: 600 12px/1 Arial, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover {
+  background: #353944;
+}
+
+button:focus-visible {
+  outline: 2px solid #58a6ff;
+  outline-offset: 2px;
+}
+
+button.active {
+  border-color: #ff4d4d;
+  background: #ff3b30;
+  color: #ffffff;
+}
+
+.divider {
+  width: 1px;
+  height: 26px;
+  background: #484b55;
+}
+
+#canvas-shell {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  overflow: auto;
+  border-radius: 8px;
+  text-align: center;
+}
+
+#capture-canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.5);
+  touch-action: none;
+  cursor: crosshair;
+}
+
+#toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 20;
+  transform: translate(-50%, 16px);
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #31343b;
+  color: #ffffff;
+  font: 600 13px/1.35 Arial, sans-serif;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+#toast.visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
